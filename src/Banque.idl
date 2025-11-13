@@ -1,0 +1,17 @@
+module corbaBanque {
+    struct Compte {
+        long code;
+        float solde;
+    };
+    
+    typedef sequence<Compte> tabComptes;
+    
+    interface IBanqueRemote {  // ⚠️ Doit être "IBanqueRemote" pas "JBanqueRemote"
+        void creerCompte(in Compte cpte);
+        boolean verser(in float mt, in long code);
+        boolean retirer(in float mt, in long code);
+        Compte getCompte(in long code);
+        tabComptes getComptes();
+        double conversion(in float mt);
+    };
+};

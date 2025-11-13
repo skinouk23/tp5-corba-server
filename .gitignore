@@ -1,0 +1,22 @@
+mon-projet-client-serveur/
+
+# Fichiers Java
+*.class
+*.jar
+*.war
+
+# Dossiers de build
+bin/
+target/
+build/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.log.*
+.DS_Store
